@@ -139,3 +139,7 @@ cd ../org && terraform destroy   # closes the member accounts
 ## Caveats
 
 AWS can change caching behavior at any time, and results depend on request rate, client location and API. Re-run before relying on these numbers. See the article's *Limitations* section.
+
+## License
+
+[MIT](LICENSE)
