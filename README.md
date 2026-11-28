@@ -2,7 +2,7 @@
 
 A test harness that measures **how long revoked AWS credentials keep working**, per revocation method, service, region and connection mode.
 
-It goes with the article *"We revoked AWS credentials 410 times. Here's how long they kept working."* on AWS Builder Center.
+It goes with the article **[We revoked AWS credentials 410 times. Here's how long they kept working.](https://builder.aws.com/content/3Mhl4zqSzLG7sl4tWLCBsgZ5Ryp/we-revoked-aws-credentials-410-times-heres-how-long-they-kept-working)** on AWS Builder Center.
 
 ## Results at a glance
 
