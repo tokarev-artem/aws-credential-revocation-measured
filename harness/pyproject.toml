@@ -1,0 +1,9 @@
+[project]
+name = "iam-revocation-harness"
+version = "0.1.0"
+description = "Measure how long AWS IAM credential revocations take to be enforced"
+requires-python = ">=3.12"
+dependencies = [
+    "boto3>=1.40",
+    "matplotlib>=3.11.2",
+]

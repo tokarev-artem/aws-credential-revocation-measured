@@ -1,0 +1,3 @@
+# Defaults for python -m revocation (or pass --profile / --mgmt-profile)
+export REVOCATION_PROFILE=revocation-target
+export REVOCATION_MGMT_PROFILE=management

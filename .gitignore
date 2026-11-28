@@ -1,0 +1,20 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.example.tfvars
+.terraform.lock.hcl.bak
+results/
+__pycache__/
+.venv/
+harness/targets.json
+infra/**/.build/
+tfplan
+*.plan
+
+# Not part of the public repo
+article/
+notes/
+.envrc
+.DS_Store
+*.tfplan
